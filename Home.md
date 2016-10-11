@@ -1,1 +1,1 @@
-Welcome to the simatch wiki!
+Welcome to the simatch wiki! Please refer to [README.md](README.md) for information.
